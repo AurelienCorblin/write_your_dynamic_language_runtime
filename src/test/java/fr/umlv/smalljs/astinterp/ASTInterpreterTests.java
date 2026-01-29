@@ -20,7 +20,7 @@ public class ASTInterpreterTests {
     return outStream.toString(UTF_8).replace("\r\n", "\n");
   }
 
-  /*
+
   @Nested
   public class Q2 {
     @Test
@@ -145,7 +145,7 @@ public class ASTInterpreterTests {
       assertEquals("undefined\n", execute("print(a);\nvar a = 2;\n"));
     }
   }
-
+/*
   @Nested
   public class Q10 {
     @Test
